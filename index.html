@@ -2027,7 +2027,7 @@
         if (userIsLoggedIn) {
           try {
             // Import the auth module and check admin status
-            const authModule = await import("./firebaseauth.js");
+            const authModule = await import("/static/js/firebaseauth.js");
             const userData = await authModule.getUserData();
 
             console.log("User data from Firebase:", userData);
@@ -3455,7 +3455,7 @@ document.getElementById("newsletterForm").addEventListener("submit", async funct
         if (userIsLoggedIn) {
           try {
             // Import the auth module and check admin status
-            const authModule = await import("./firebaseauth.js");
+            const authModule = await import("/static/js/firebaseauth.js");
             const userData = await authModule.getUserData();
 
             console.log("User data from Firebase:", userData);

@@ -2410,7 +2410,7 @@
           if (!loggedInUserId) return;
 
           // Import the admin check function from firebaseauth.js
-          const authModule = await import("./firebaseauth.js");
+          const authModule = await import("/static/js/firebaseauth.js");
           const isAdmin = await authModule.checkIfUserIsAdmin();
 
           console.log("Dashboard admin check - Is admin:", isAdmin);
